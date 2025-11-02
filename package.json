@@ -1,0 +1,21 @@
+{
+  "name": "playwrightcucumberts",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.9.2",
+    "playwright": "^1.56.1"
+  },
+  "dependencies": {
+    "@cucumber/cucumber": "^12.2.0",
+    "ts-node": "^10.9.2"
+  }
+}

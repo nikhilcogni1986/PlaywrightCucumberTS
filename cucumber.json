@@ -1,0 +1,7 @@
+{
+    "default": {
+      "Path": ["src/test/Features"],
+       "require" : ["src/test/stepDefinitions/*.js"], 
+       "requireModule": ["ts-node/register"]
+    }
+}
